@@ -10,28 +10,28 @@
 class Floot < Formula
   desc "Command line tool for the Floot starter kit"
   homepage "https://floot.dev"
-  version "1.1.3"
+  version "1.1.4"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/flootdotdev/floot/releases/download/cli-v1.1.3/floot-brew-macos-arm64.tar.gz"
-      sha256 "e9e04bdb9f36723453ea7be3bb5f777fc525220a2e92563f669eb2e23077f6b2"
+      url "https://github.com/flootdotdev/floot/releases/download/cli-v1.1.4/floot-brew-macos-arm64.tar.gz"
+      sha256 "bf3c9dbddba931309cafc6bb84505a7e2a4ad72f911a929a63dd21a84bf5354f"
     end
     on_intel do
-      url "https://github.com/flootdotdev/floot/releases/download/cli-v1.1.3/floot-brew-macos-x64.tar.gz"
-      sha256 "d39513a01511d5c16a207cd2af6f30db848bed1efd9df09b6da681752c72ffaa"
+      url "https://github.com/flootdotdev/floot/releases/download/cli-v1.1.4/floot-brew-macos-x64.tar.gz"
+      sha256 "d51f29f0f8434da11a2b83d3119bc55a833372342214738a720c09d0eac99bc5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/flootdotdev/floot/releases/download/cli-v1.1.3/floot-brew-linux-arm64.tar.gz"
-      sha256 "363f8f4bdba7aa7fd73fc47e250516d663fa9d5d3e145ba0b8f05c54a11d7967"
+      url "https://github.com/flootdotdev/floot/releases/download/cli-v1.1.4/floot-brew-linux-arm64.tar.gz"
+      sha256 "75454ae83c53f135c3227f0a2ca02cb17162ae0e1dbf50c04619d876740a8a02"
     end
     on_intel do
-      url "https://github.com/flootdotdev/floot/releases/download/cli-v1.1.3/floot-brew-linux-x64.tar.gz"
-      sha256 "f1dfa3021f32278b3f004ab51b4ef855434c84527bc9c533291c7d9b58f47d8f"
+      url "https://github.com/flootdotdev/floot/releases/download/cli-v1.1.4/floot-brew-linux-x64.tar.gz"
+      sha256 "d49211a03955332ecf7ef383b6fb5f48b34bfb51ca73b3b7f7b4a81e621d2c65"
     end
   end
 
